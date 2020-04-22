@@ -56,12 +56,18 @@ CLion use CMake to manage projects. Under Windows, you may also install mingw64 
 
 Using CLion is quite easy and intuitive. Just open the SWAT path from `File -> Open...`. Then CLion will automatically load the project by CMakeLists.txt existed in SWAT directory.  Now, you can build SWAT model by typing `Ctrl+F9` or clicking the build button.
 
-With the latest [Fortran plugin with GDB support](https://plugins.jetbrains.com/plugin/9699-fortran/update/39683),
+With the latest [Fortran plugin with GDB support](https://plugins.jetbrains.com/plugin/9699-fortran),
 we can debugging SWAT in the familiar JetBrains' way.
 
 ![Debugging by Fortran plugin with GDB support](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb.jpg)
 
+[Fig 1. Build SWAT executable in CLion](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb.jpg)
+
+
+
 ![Debugging by Fortran plugin with GDB support 2](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb_2.jpg)
+
+[Fig 2. Debug Fortran code in CLion](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb_2.jpg)
 
 
 
