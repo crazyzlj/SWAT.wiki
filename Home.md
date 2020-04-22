@@ -59,13 +59,13 @@ Using CLion is quite easy and intuitive. Just open the SWAT path from `File -> O
 With the latest [Fortran plugin with GDB support](https://plugins.jetbrains.com/plugin/9699-fortran),
 we can debugging SWAT in the familiar JetBrains' way.
 
-![Debugging by Fortran plugin with GDB support](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb.jpg)
+![Debugging by Fortran plugin with GDB support](https://zhulj-blog.oss-cn-beijing.aliyuncs.com/SWAT-related/img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb.jpg)
 
 [Fig 1. Build SWAT executable in CLion](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb.jpg)
 
 
 
-![Debugging by Fortran plugin with GDB support 2](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb_2.jpg)
+![Debugging by Fortran plugin with GDB support 2](https://zhulj-blog.oss-cn-beijing.aliyuncs.com/SWAT-related/img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb_2.jpg)
 
 [Fig 2. Debug Fortran code in CLion](img/debug_using_CLion_with_Fortran_plugin_based_on_gfortran_and_gdb_2.jpg)
 
